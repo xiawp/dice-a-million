@@ -1,0 +1,7 @@
+english
+spanish
+schinese
+german
+brazilian
+russian
+french
